@@ -32,6 +32,6 @@ public final class Maths {
      * 例如timestamp=1690001234567，interval = 1000ms，结果为1690001234000（即对齐到秒级别）
      */
     public static long roundDown(long input, long interval) {
-
+        return (input / interval) * interval;
     }
 }

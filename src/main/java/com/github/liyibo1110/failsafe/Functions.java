@@ -8,7 +8,9 @@ import com.github.liyibo1110.failsafe.function.CheckedSupplier;
 import com.github.liyibo1110.failsafe.function.ContextualRunnable;
 import com.github.liyibo1110.failsafe.function.ContextualSupplier;
 import com.github.liyibo1110.failsafe.internal.util.Assert;
+import com.github.liyibo1110.failsafe.spi.AsyncExecutionInternal;
 import com.github.liyibo1110.failsafe.spi.ExecutionResult;
+import com.github.liyibo1110.failsafe.spi.FailsafeFuture;
 import com.github.liyibo1110.failsafe.spi.Scheduler;
 
 import java.util.concurrent.Callable;
@@ -47,7 +49,7 @@ final class Functions {
 
             synchronized(execution.getLock()) {
                 execution.setInterruptable(false);
-                if(execution.isInterrupted) {
+                if(execution.isInterrupted()) {
                     Thread.interrupted();
                     return execution.getResult();
                 }else if(throwable instanceof InterruptedException) {

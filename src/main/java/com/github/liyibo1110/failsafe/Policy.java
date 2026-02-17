@@ -1,5 +1,7 @@
 package com.github.liyibo1110.failsafe;
 
+import com.github.liyibo1110.failsafe.spi.PolicyExecutor;
+
 /**
  * 处理请求的规则
  * @author liyibo

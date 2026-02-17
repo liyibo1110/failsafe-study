@@ -1,7 +1,7 @@
 package com.github.liyibo1110.failsafe;
 
 /**
- * 任务运行时的上下文操作（异步扩展版）
+ * 任务运行时的上下文操作（异步）
  * @author liyibo
  * @date 2026-02-16 11:55
  */

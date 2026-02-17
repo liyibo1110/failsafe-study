@@ -11,7 +11,7 @@ public class ExecutionAttemptedEvent<R> extends ExecutionEvent {
     private final R result;
     private final Throwable exception;
 
-    ExecutionAttemptedEvent(R result, Throwable exception, ExecutionContext<R> context) {
+    public ExecutionAttemptedEvent(R result, Throwable exception, ExecutionContext<R> context) {
         super(context);
         this.result = result;
         this.exception = exception;

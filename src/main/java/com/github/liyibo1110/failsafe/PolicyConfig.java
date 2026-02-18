@@ -4,7 +4,7 @@ import com.github.liyibo1110.failsafe.event.EventListener;
 import com.github.liyibo1110.failsafe.event.ExecutionCompletedEvent;
 
 /**
- * Policy的配置相关
+ * policy的配置相关（只有2个listener可配置）
  * @author liyibo
  * @date 2026-02-17 18:49
  */

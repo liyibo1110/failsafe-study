@@ -31,7 +31,7 @@ public interface DelayablePolicy<R> extends Policy<R> {
             // 延迟条件2：result和delayResult要匹配
             boolean delayResultMatched = delayResult == null || delayResult.equals(result);
             // 延迟条件3：如果配置了delayException，则要和result的exception类型匹配
-            boolean delayExceptionMatched  = delayFailure == null || (exception != null && delayFailure.isAssignableFrom(exception.getClass()))
+            boolean delayExceptionMatched  = delayFailure == null || (exception != null && delayFailure.isAssignableFrom(exception.getClass()));
             if(delayResultMatched && delayExceptionMatched) {   // 都满足了就会计算delay时间
                 try {
                     computed = Durations.ofSafeNanos(config.getDelayFn().get(context));

@@ -16,5 +16,5 @@ public interface PolicyListeners<S, R> {
      * policy无法处理execution时，注册要调用的listener，代表policy无法产生成功的结果
      * 注意：会忽略listener内部抛出的任何异常，如果想为执行失败提供替代结果，要使用Fallback
      */
-    S onFailure(EventListener<ExecutionCompletedEvent<R>> listener)
+    S onFailure(EventListener<ExecutionCompletedEvent<R>> listener);
 }

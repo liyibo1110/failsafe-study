@@ -1,6 +1,7 @@
 package com.github.liyibo1110.failsafe;
 
 import com.github.liyibo1110.failsafe.spi.ExecutionResult;
+import com.github.liyibo1110.failsafe.spi.PolicyExecutor;
 import com.github.liyibo1110.failsafe.spi.Scheduler;
 import com.github.liyibo1110.failsafe.spi.SyncExecutionInternal;
 
